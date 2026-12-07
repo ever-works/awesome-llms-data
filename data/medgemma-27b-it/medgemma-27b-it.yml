@@ -1,0 +1,10 @@
+name: "medgemma-27b-it"
+description: "medgemma-27b-it is a multimodal model from Google, with weights published on Hugging Face (Hugging Face lists about 27B parameters). License: health-ai-developer-foundations."
+source_url: "https://huggingface.co/google/medgemma-27b-it"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Google\n- Parameters: 27B\n- License: health-ai-developer-foundations\n\n## Links\n\n- Website: <https://huggingface.co/google/medgemma-27b-it>\n"
+updated_at: "2026-12-07 18:04"

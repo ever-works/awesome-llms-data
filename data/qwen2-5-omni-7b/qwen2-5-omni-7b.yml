@@ -1,0 +1,10 @@
+name: "Qwen2.5-Omni-7B"
+description: "Qwen2.5-Omni-7B is a multimodal model from Alibaba Qwen, with weights published on Hugging Face. License: apache-2.0."
+source_url: "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Alibaba Qwen\n- License: apache-2.0\n\n## Links\n\n- Website: <https://huggingface.co/Qwen/Qwen2.5-Omni-7B>\n"
+updated_at: "2026-12-07 18:04"

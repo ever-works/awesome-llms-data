@@ -1,0 +1,11 @@
+name: "Grok 4.20 Reasoning"
+description: "Grok 4.20 variant with reasoning, described as a fast model for agentic tool use with low hallucination targets."
+source_url: "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning"
+category: "Reasoning Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.grok.com.ico"
+markdown: "## Details\n\n- Provider: xAI\n- Context window: 1M tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://docs.grok.com/developers/models/grok-4.20-0309-reasoning>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Pixtral-12B-2409"
+description: "Pixtral-12B-2409 is a multimodal model from Mistral AI, with weights published on Hugging Face. License: Apache-2.0."
+source_url: "https://huggingface.co/mistralai/Pixtral-12B-2409"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/mistralai/Pixtral-12B-2409>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

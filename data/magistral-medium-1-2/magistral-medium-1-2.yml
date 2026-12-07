@@ -1,0 +1,11 @@
+name: "Magistral Medium 1.2"
+description: "Mistral reasoning model aimed at domain-specific, transparent, multilingual tasks."
+source_url: "https://docs.mistral.ai/models/magistral-medium-1-2-25-09"
+category: "Reasoning Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.mistral.ai.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n\n## Links\n\n- Website: <https://docs.mistral.ai/models/magistral-medium-1-2-25-09>\n"
+updated_at: "2026-12-07 18:04"

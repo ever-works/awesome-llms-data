@@ -1,0 +1,10 @@
+name: "gpt-neox-20b"
+description: "gpt-neox-20b is an open-weight language model from EleutherAI, with weights published on Hugging Face (Hugging Face lists about 21B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/EleutherAI/gpt-neox-20b"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: EleutherAI\n- Parameters: 21B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/EleutherAI/gpt-neox-20b>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

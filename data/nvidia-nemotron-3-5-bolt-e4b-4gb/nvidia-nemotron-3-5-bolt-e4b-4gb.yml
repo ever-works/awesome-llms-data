@@ -1,0 +1,10 @@
+name: "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
+description: "NVIDIA-Nemotron-3.5-Bolt-E4B-4GB is a compact language model from NVIDIA, with weights published on Hugging Face. License: openmdw-1.1."
+source_url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
+category: "Small & On-Device Models"
+tags:
+  - "open-weights"
+  - "on-device"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- License: openmdw-1.1\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB>\n"
+updated_at: "2026-12-07 18:04"

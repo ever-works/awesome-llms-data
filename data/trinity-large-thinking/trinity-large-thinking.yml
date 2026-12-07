@@ -1,0 +1,10 @@
+name: "Trinity-Large-Thinking"
+description: "Trinity-Large-Thinking is a reasoning-oriented language model from Arcee AI, with weights published on Hugging Face (Hugging Face lists about 399B parameters). License: openmdw-1.1."
+source_url: "https://huggingface.co/arcee-ai/Trinity-Large-Thinking"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Arcee AI\n- Parameters: 399B\n- License: openmdw-1.1\n\n## Links\n\n- Website: <https://huggingface.co/arcee-ai/Trinity-Large-Thinking>\n"
+updated_at: "2026-12-07 18:04"

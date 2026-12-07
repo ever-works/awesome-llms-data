@@ -1,0 +1,10 @@
+name: "Mistral Small Creative"
+description: "Experimental Mistral Small variant served through the Mistral API under a labs identifier."
+source_url: "https://docs.mistral.ai/models/mistral-small-creative-25-12"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.mistral.ai.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n\n## Links\n\n- Website: <https://docs.mistral.ai/models/mistral-small-creative-25-12>\n"
+updated_at: "2026-12-07 18:04"

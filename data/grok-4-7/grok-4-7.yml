@@ -1,0 +1,10 @@
+name: "Grok 4.7"
+description: "Top Grok model for programming, agent-style tasks and general knowledge work."
+source_url: "https://docs.grok.com/developers/models/grok-4.7"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.grok.com.ico"
+markdown: "## Details\n\n- Provider: xAI\n- Context window: 500K tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://docs.grok.com/developers/models/grok-4.7>\n"
+updated_at: "2026-12-07 18:04"

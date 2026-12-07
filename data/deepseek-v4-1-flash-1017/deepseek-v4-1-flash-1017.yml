@@ -1,0 +1,10 @@
+name: "DeepSeek-V4.1-Flash-1017"
+description: "DeepSeek-V4.1-Flash-1017 is an open-weight language model from DeepSeek, with weights published on Hugging Face (Hugging Face lists about 763B parameters). License: MIT."
+source_url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: DeepSeek\n- Parameters: 763B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "MiniCPM-V-4.7-35B-A3B"
+description: "MiniCPM-V-4.7-35B-A3B is a multimodal model from OpenBMB, with weights published on Hugging Face (Hugging Face lists about 35B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: OpenBMB\n- Parameters: 35B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

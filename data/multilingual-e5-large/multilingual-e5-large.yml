@@ -1,0 +1,11 @@
+name: "multilingual-e5-large"
+description: "multilingual-e5-large is an embedding model from Microsoft Research Asia (intfloat), with weights published on Hugging Face (Hugging Face lists about 560M parameters). License: MIT."
+source_url: "https://huggingface.co/intfloat/multilingual-e5-large"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Microsoft Research Asia (intfloat)\n- Parameters: 560M\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/intfloat/multilingual-e5-large>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

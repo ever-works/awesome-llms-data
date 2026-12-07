@@ -1,0 +1,10 @@
+name: "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
+description: "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B is a multimodal model from NVIDIA, with weights published on Hugging Face (Hugging Face lists about 124B parameters). License: openmdw-1.1."
+source_url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- Parameters: 124B\n- License: openmdw-1.1\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16>\n"
+updated_at: "2026-12-07 18:04"

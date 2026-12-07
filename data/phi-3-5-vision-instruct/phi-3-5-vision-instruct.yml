@@ -1,0 +1,11 @@
+name: "Phi-3.5-vision-instruct"
+description: "Phi-3.5-vision-instruct is a multimodal model from Microsoft, with weights published on Hugging Face (Hugging Face lists about 4.1B parameters). License: MIT."
+source_url: "https://huggingface.co/microsoft/Phi-3.5-vision-instruct"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Microsoft\n- Parameters: 4.1B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/microsoft/Phi-3.5-vision-instruct>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

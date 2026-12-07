@@ -1,0 +1,11 @@
+name: "command-a-vision-07-2025"
+description: "command-a-vision-07-2025 is a multimodal model from Cohere, with weights published on Hugging Face (Hugging Face lists about 112B parameters). License: CC-BY-NC-4.0."
+source_url: "https://huggingface.co/CohereLabs/command-a-vision-07-2025"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "non-commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Cohere\n- Parameters: 112B\n- License: CC-BY-NC-4.0\n\n## Links\n\n- Website: <https://huggingface.co/CohereLabs/command-a-vision-07-2025>\n"
+updated_at: "2026-12-07 18:04"

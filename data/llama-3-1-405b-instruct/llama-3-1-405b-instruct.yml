@@ -1,0 +1,9 @@
+name: "Llama-3.1-405B-Instruct"
+description: "Llama-3.1-405B-Instruct is an open-weight language model from Meta, with weights published on Hugging Face (Hugging Face lists about 406B parameters). License: Llama 3.1 Community License."
+source_url: "https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Meta\n- Parameters: 406B\n- License: Llama 3.1 Community License\n\n## Links\n\n- Website: <https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct>\n"
+updated_at: "2026-12-07 18:04"

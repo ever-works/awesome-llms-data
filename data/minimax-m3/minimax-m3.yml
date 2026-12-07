@@ -1,0 +1,9 @@
+name: "MiniMax-M3"
+description: "MiniMax-M3 is an open-weight language model from MiniMax, with weights published on Hugging Face (Hugging Face lists about 427B parameters). License: minimax-community."
+source_url: "https://huggingface.co/MiniMaxAI/MiniMax-M3"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: MiniMax\n- Parameters: 427B\n- License: minimax-community\n\n## Links\n\n- Website: <https://huggingface.co/MiniMaxAI/MiniMax-M3>\n"
+updated_at: "2026-12-07 18:04"

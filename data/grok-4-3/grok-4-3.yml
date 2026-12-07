@@ -1,0 +1,10 @@
+name: "Grok 4.3"
+description: "Grok model for quick, dependable tool calling and instruction following."
+source_url: "https://docs.grok.com/developers/models/grok-4.3"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.grok.com.ico"
+markdown: "## Details\n\n- Provider: xAI\n- Context window: 1M tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://docs.grok.com/developers/models/grok-4.3>\n"
+updated_at: "2026-12-07 18:04"

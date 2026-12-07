@@ -1,0 +1,10 @@
+name: "NVIDIA-Nemotron-Nano-9B-v2"
+description: "NVIDIA-Nemotron-Nano-9B-v2 is a reasoning-oriented language model from NVIDIA, with weights published on Hugging Face (Hugging Face lists about 8.9B parameters). License: nvidia-open-model-license."
+source_url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- Parameters: 8.9B\n- License: nvidia-open-model-license\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2>\n"
+updated_at: "2026-12-07 18:04"

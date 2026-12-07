@@ -1,0 +1,11 @@
+name: "DeepSeek-R1-Distill-Qwen-32B"
+description: "DeepSeek-R1-Distill-Qwen-32B is a reasoning-oriented language model from DeepSeek, with weights published on Hugging Face (Hugging Face lists about 33B parameters). License: MIT."
+source_url: "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: DeepSeek\n- Parameters: 33B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

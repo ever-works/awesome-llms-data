@@ -1,0 +1,10 @@
+name: "Nemotron-3-Nano-Omni-30B-A3B-Reasoning"
+description: "Nemotron-3-Nano-Omni-30B-A3B-Reasoning is a multimodal model from NVIDIA, with weights published on Hugging Face (Hugging Face lists about 33B parameters). License: nvidia-open-model-agreement."
+source_url: "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- Parameters: 33B\n- License: nvidia-open-model-agreement\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "bloom"
+description: "bloom is an open-weight language model from BigScience, with weights published on Hugging Face (Hugging Face lists about 176B parameters). License: BigScience RAIL 1.0."
+source_url: "https://huggingface.co/bigscience/bloom"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "non-commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: BigScience\n- Parameters: 176B\n- License: BigScience RAIL 1.0\n\n## Links\n\n- Website: <https://huggingface.co/bigscience/bloom>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,20 @@
+- id: api
+  name: "API"
+- id: coding
+  name: "Coding"
+- id: embeddings
+  name: "Embeddings"
+- id: multimodal
+  name: "Multimodal"
+- id: non-commercial
+  name: "Non-Commercial"
+- id: on-device
+  name: "On-Device"
+- id: open-weights
+  name: "Open Weights"
+- id: permissive-license
+  name: "Permissive License"
+- id: proprietary
+  name: "Proprietary"
+- id: reasoning
+  name: "Reasoning"

@@ -1,0 +1,10 @@
+name: "Codestral-22B-v0.1"
+description: "Codestral-22B-v0.1 is a code-oriented language model from Mistral AI, with weights published on Hugging Face (Hugging Face lists about 22B parameters). License: mnpl."
+source_url: "https://huggingface.co/mistralai/Codestral-22B-v0.1"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n- Parameters: 22B\n- License: mnpl\n\n## Links\n\n- Website: <https://huggingface.co/mistralai/Codestral-22B-v0.1>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "FastVLM-0.5B"
+description: "FastVLM-0.5B is a multimodal model from Apple, with weights published on Hugging Face. License: Apple Machine Learning Research Model License."
+source_url: "https://huggingface.co/apple/FastVLM-0.5B"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Apple\n- License: Apple Machine Learning Research Model License\n\n## Links\n\n- Website: <https://huggingface.co/apple/FastVLM-0.5B>\n"
+updated_at: "2026-12-07 18:04"

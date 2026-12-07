@@ -1,0 +1,11 @@
+name: "Kimi-VL-A3B-Thinking-2506"
+description: "Kimi-VL-A3B-Thinking-2506 is a multimodal model from Moonshot AI, with weights published on Hugging Face (Hugging Face lists about 16B parameters). License: MIT."
+source_url: "https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Moonshot AI\n- Parameters: 16B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

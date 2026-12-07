@@ -1,0 +1,11 @@
+name: "GPT-Realtime-2.1"
+description: "Voice model with reasoning for voice agents, with tool use and better handling of interruptions, silence and noise."
+source_url: "https://developers.openai.com/api/docs/models/gpt-realtime-2.1"
+category: "Multimodal Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 128K tokens\n- Max output: 32K tokens\n- Modalities: text, audio, image in; text, audio out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-realtime-2.1>\n"
+updated_at: "2026-12-07 18:04"

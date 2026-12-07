@@ -1,0 +1,11 @@
+name: "Ming-flash-omni-2.0"
+description: "Ming-flash-omni-2.0 is a multimodal model from inclusionAI (Ant Group), with weights published on Hugging Face (Hugging Face lists about 104B parameters). License: MIT."
+source_url: "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: inclusionAI (Ant Group)\n- Parameters: 104B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/inclusionAI/Ming-flash-omni-2.0>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

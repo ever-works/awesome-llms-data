@@ -1,0 +1,9 @@
+name: "Qwen3.8-2.4T-A95B"
+description: "Qwen3.8-2.4T-A95B is an open-weight language model from Alibaba Qwen, with weights published on Hugging Face (Hugging Face lists about 2.4T parameters). License: qwen3.8-max."
+source_url: "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Alibaba Qwen\n- Parameters: 2.4T\n- License: qwen3.8-max\n\n## Links\n\n- Website: <https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B>\n"
+updated_at: "2026-12-07 18:04"

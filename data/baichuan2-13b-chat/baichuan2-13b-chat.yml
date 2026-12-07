@@ -1,0 +1,9 @@
+name: "Baichuan2-13B-Chat"
+description: "Baichuan2-13B-Chat is an open-weight language model from Baichuan, with weights published on Hugging Face."
+source_url: "https://huggingface.co/baichuan-inc/Baichuan2-13B-Chat"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Baichuan\n\n## Links\n\n- Website: <https://huggingface.co/baichuan-inc/Baichuan2-13B-Chat>\n"
+updated_at: "2026-12-07 18:04"

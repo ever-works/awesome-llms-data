@@ -1,0 +1,11 @@
+name: "Gemini Embedding 2"
+description: "Google multimodal embedding model that maps text, images, video, audio and PDFs into one shared space for semantic search and retrieval."
+source_url: "https://aistudio.google.com/docs/models/gemini-embedding-2"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Modalities: text, image, video, audio, PDF\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-embedding-2>\n"
+updated_at: "2026-12-07 18:04"

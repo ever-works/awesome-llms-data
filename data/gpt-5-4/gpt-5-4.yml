@@ -1,0 +1,10 @@
+name: "GPT-5.4"
+description: "OpenAI flagship from the GPT-5.4 release for professional and coding work, offered at a lower price than later tiers."
+source_url: "https://developers.openai.com/api/docs/models/gpt-5.4"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 1.05M tokens\n- Max output: 128K tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-5.4>\n"
+updated_at: "2026-12-07 18:04"

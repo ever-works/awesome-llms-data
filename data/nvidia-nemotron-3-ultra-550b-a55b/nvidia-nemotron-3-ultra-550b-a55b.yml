@@ -1,0 +1,10 @@
+name: "NVIDIA-Nemotron-3-Ultra-550B-A55B"
+description: "NVIDIA-Nemotron-3-Ultra-550B-A55B is a reasoning-oriented language model from NVIDIA, with weights published on Hugging Face (Hugging Face lists about 561B parameters). License: openmdw-1.1."
+source_url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- Parameters: 561B\n- License: openmdw-1.1\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16>\n"
+updated_at: "2026-12-07 18:04"

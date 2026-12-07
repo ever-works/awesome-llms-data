@@ -1,0 +1,10 @@
+name: "LFM2.5-1.2B-Instruct"
+description: "LFM2.5-1.2B-Instruct is a compact language model from Liquid AI, with weights published on Hugging Face (Hugging Face lists about 1.2B parameters). License: lfm1.0."
+source_url: "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct"
+category: "Small & On-Device Models"
+tags:
+  - "open-weights"
+  - "on-device"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Liquid AI\n- Parameters: 1.2B\n- License: lfm1.0\n\n## Links\n\n- Website: <https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct>\n"
+updated_at: "2026-12-07 18:04"

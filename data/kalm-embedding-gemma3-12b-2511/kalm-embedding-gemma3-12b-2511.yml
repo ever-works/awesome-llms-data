@@ -1,0 +1,10 @@
+name: "KaLM-Embedding-Gemma3-12B-2511"
+description: "KaLM-Embedding-Gemma3-12B-2511 is an embedding model from Tencent, with weights published on Hugging Face (Hugging Face lists about 12B parameters). License: tencent-kalm-embedding-community."
+source_url: "https://huggingface.co/tencent/KaLM-Embedding-Gemma3-12B-2511"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Tencent\n- Parameters: 12B\n- License: tencent-kalm-embedding-community\n\n## Links\n\n- Website: <https://huggingface.co/tencent/KaLM-Embedding-Gemma3-12B-2511>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,9 @@
+name: "gemma-2-9b-it"
+description: "gemma-2-9b-it is an open-weight language model from Google, with weights published on Hugging Face (Hugging Face lists about 9.2B parameters). License: Gemma Terms of Use."
+source_url: "https://huggingface.co/google/gemma-2-9b-it"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Google\n- Parameters: 9.2B\n- License: Gemma Terms of Use\n\n## Links\n\n- Website: <https://huggingface.co/google/gemma-2-9b-it>\n"
+updated_at: "2026-12-07 18:04"

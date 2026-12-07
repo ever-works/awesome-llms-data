@@ -1,0 +1,10 @@
+name: "GPT-6.2 Sol"
+description: "OpenAI model positioned for everyday work including coding and agents at scale, balancing price and performance."
+source_url: "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 1.05M tokens\n- Max output: 128K tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-6.2-sol>\n"
+updated_at: "2026-12-07 18:04"

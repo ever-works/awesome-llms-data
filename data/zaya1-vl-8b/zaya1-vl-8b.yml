@@ -1,0 +1,11 @@
+name: "ZAYA1-VL-8B"
+description: "ZAYA1-VL-8B is a multimodal model from Zyphra, with weights published on Hugging Face. License: Apache-2.0."
+source_url: "https://huggingface.co/Zyphra/ZAYA1-VL-8B"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Zyphra\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/Zyphra/ZAYA1-VL-8B>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

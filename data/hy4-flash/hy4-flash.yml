@@ -1,0 +1,9 @@
+name: "Hy4-flash"
+description: "Hy4-flash is an open-weight language model from Tencent, with weights published on Hugging Face (Hugging Face lists about 220B parameters). License: tencent-hy-license."
+source_url: "https://huggingface.co/tencent/Hy4-flash"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Tencent\n- Parameters: 220B\n- License: tencent-hy-license\n\n## Links\n\n- Website: <https://huggingface.co/tencent/Hy4-flash>\n"
+updated_at: "2026-12-07 18:04"

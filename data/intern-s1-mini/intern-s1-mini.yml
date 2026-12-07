@@ -1,0 +1,11 @@
+name: "Intern-S1-mini"
+description: "Intern-S1-mini is a multimodal model from Shanghai AI Laboratory, with weights published on Hugging Face (Hugging Face lists about 8.5B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/internlm/Intern-S1-mini"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Shanghai AI Laboratory\n- Parameters: 8.5B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/internlm/Intern-S1-mini>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "GLM-4.1V-9B-Thinking"
+description: "GLM-4.1V-9B-Thinking is a multimodal model from Zhipu AI (Z.ai), with weights published on Hugging Face (Hugging Face lists about 10B parameters). License: MIT."
+source_url: "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Zhipu AI (Z.ai)\n- Parameters: 10B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

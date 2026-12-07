@@ -1,0 +1,10 @@
+name: "Hermes-4-405B"
+description: "Hermes-4-405B is a reasoning-oriented language model from Nous Research, with weights published on Hugging Face (Hugging Face lists about 406B parameters). License: Llama 3 Community License."
+source_url: "https://huggingface.co/NousResearch/Hermes-4-405B"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Nous Research\n- Parameters: 406B\n- License: Llama 3 Community License\n\n## Links\n\n- Website: <https://huggingface.co/NousResearch/Hermes-4-405B>\n"
+updated_at: "2026-12-07 18:04"

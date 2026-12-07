@@ -1,0 +1,9 @@
+name: "grok-2"
+description: "grok-2 is an open-weight language model from xAI, with weights published on Hugging Face."
+source_url: "https://huggingface.co/xai-org/grok-2"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: xAI\n\n## Links\n\n- Website: <https://huggingface.co/xai-org/grok-2>\n"
+updated_at: "2026-12-07 18:04"

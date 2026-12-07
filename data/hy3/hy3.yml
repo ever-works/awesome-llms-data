@@ -1,0 +1,10 @@
+name: "Hy3"
+description: "Hy3 is an open-weight language model from Tencent, with weights published on Hugging Face (Hugging Face lists about 299B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/tencent/Hy3"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Tencent\n- Parameters: 299B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/tencent/Hy3>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

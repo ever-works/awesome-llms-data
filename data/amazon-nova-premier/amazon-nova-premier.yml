@@ -1,0 +1,10 @@
+name: "Amazon Nova Premier"
+description: "Most capable model in the first Amazon Nova generation, taking text, image and video input on Amazon Bedrock."
+source_url: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-premier.html"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "## Details\n\n- Provider: Amazon\n- Context window: 1M tokens\n- Modalities: text, image, video in; text out\n\n## Links\n\n- Website: <https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-premier.html>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Qwen3-235B-A22B-Thinking-2507"
+description: "Qwen3-235B-A22B-Thinking-2507 is a reasoning-oriented language model from Alibaba Qwen, with weights published on Hugging Face (Hugging Face lists about 235B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Alibaba Qwen\n- Parameters: 235B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Devstral-2-123B-Instruct-2512"
+description: "Devstral-2-123B-Instruct-2512 is a code-oriented language model from Mistral AI, with weights published on Hugging Face (Hugging Face lists about 125B parameters)."
+source_url: "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n- Parameters: 125B\n\n## Links\n\n- Website: <https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512>\n"
+updated_at: "2026-12-07 18:04"

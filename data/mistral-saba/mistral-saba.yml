@@ -1,0 +1,10 @@
+name: "Mistral Saba"
+description: "Mistral model served through the Mistral API as mistral-saba-2502."
+source_url: "https://docs.mistral.ai/models/mistral-saba-25-02"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.mistral.ai.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n\n## Links\n\n- Website: <https://docs.mistral.ai/models/mistral-saba-25-02>\n"
+updated_at: "2026-12-07 18:04"

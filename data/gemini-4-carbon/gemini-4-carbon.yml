@@ -1,0 +1,10 @@
+name: "Gemini 4 Carbon"
+description: "Top-tier Gemini 4 model, described for demanding software engineering, multimodal knowledge work, science and cybersecurity defense."
+source_url: "https://aistudio.google.com/docs/models/gemini-4-carbon"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 1M tokens\n- Max output: 64K tokens\n- Modalities: text, image, audio, video, documents in\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-4-carbon>\n"
+updated_at: "2026-12-07 18:04"

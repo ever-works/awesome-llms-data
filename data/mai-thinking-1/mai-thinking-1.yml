@@ -1,0 +1,11 @@
+name: "MAI-Thinking-1"
+description: "Microsoft AI reasoning model described as a sparse mixture-of-experts transformer with 1T total and 35B active parameters."
+source_url: "https://microsoft.ai/mai-thinking-1"
+category: "Reasoning Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/microsoft.ai.ico"
+markdown: "## Details\n\n- Provider: Microsoft AI\n- Parameters: 1T total, 35B active\n- Context window: 256K tokens\n\n## Links\n\n- Website: <https://microsoft.ai/mai-thinking-1>\n"
+updated_at: "2026-12-07 18:04"

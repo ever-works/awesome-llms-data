@@ -1,0 +1,10 @@
+name: "GPT-6.2 Astra"
+description: "OpenAI model described for demanding projects such as building and revising software, using a computer and working with documents. It supports reasoning tokens."
+source_url: "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 1.05M tokens\n- Max output: 128K tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-6.2-astra>\n"
+updated_at: "2026-12-07 18:04"

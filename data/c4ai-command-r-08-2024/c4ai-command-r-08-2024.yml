@@ -1,0 +1,10 @@
+name: "c4ai-command-r-08-2024"
+description: "c4ai-command-r-08-2024 is an open-weight language model from Cohere, with weights published on Hugging Face (Hugging Face lists about 32B parameters). License: CC-BY-NC-4.0."
+source_url: "https://huggingface.co/CohereLabs/c4ai-command-r-08-2024"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "non-commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Cohere\n- Parameters: 32B\n- License: CC-BY-NC-4.0\n\n## Links\n\n- Website: <https://huggingface.co/CohereLabs/c4ai-command-r-08-2024>\n"
+updated_at: "2026-12-07 18:04"

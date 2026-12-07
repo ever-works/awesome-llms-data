@@ -1,0 +1,10 @@
+name: "GPT-5 mini"
+description: "Smaller, cheaper GPT-5 variant for well-defined tasks. The docs mark it deprecated."
+source_url: "https://developers.openai.com/api/docs/models/gpt-5-mini"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 400K tokens\n- Max output: 128K tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-5-mini>\n"
+updated_at: "2026-12-07 18:04"

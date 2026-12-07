@@ -1,0 +1,9 @@
+name: "Llama-3.1-Tulu-3-8B"
+description: "Llama-3.1-Tulu-3-8B is an open-weight language model from Allen Institute for AI, with weights published on Hugging Face (Hugging Face lists about 8B parameters). License: Llama 3.1 Community License."
+source_url: "https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Allen Institute for AI\n- Parameters: 8B\n- License: Llama 3.1 Community License\n\n## Links\n\n- Website: <https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B>\n"
+updated_at: "2026-12-07 18:04"

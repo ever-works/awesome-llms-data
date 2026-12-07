@@ -1,0 +1,11 @@
+name: "Yi-1.5-6B-Chat"
+description: "Yi-1.5-6B-Chat is a compact language model from 01.AI, with weights published on Hugging Face (Hugging Face lists about 6.1B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/01-ai/Yi-1.5-6B-Chat"
+category: "Small & On-Device Models"
+tags:
+  - "open-weights"
+  - "on-device"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: 01.AI\n- Parameters: 6.1B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/01-ai/Yi-1.5-6B-Chat>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "command-a-plus-05-2026-w4a4"
+description: "command-a-plus-05-2026-w4a4 is a multimodal model from Cohere, with weights published on Hugging Face (Hugging Face lists about 219B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/CohereLabs/command-a-plus-05-2026-w4a4"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Cohere\n- Parameters: 219B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/CohereLabs/command-a-plus-05-2026-w4a4>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

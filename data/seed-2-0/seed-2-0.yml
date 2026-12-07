@@ -1,0 +1,10 @@
+name: "Seed 2.0"
+description: "Model series from ByteDance Seed announced in 2026, with Pro, Lite, Mini and Code models available through Volcano Engine."
+source_url: "https://seed.bytedance.com/en/blog/seed-2-0-official-launch"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/seed.bytedance.com.ico"
+markdown: "## Details\n\n- Provider: ByteDance Seed\n\n## Links\n\n- Website: <https://seed.bytedance.com/en/blog/seed-2-0-official-launch>\n"
+updated_at: "2026-12-07 18:04"

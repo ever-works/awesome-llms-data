@@ -1,0 +1,11 @@
+name: "Apriel-5B-Instruct"
+description: "Apriel-5B-Instruct is a compact language model from ServiceNow, with weights published on Hugging Face (Hugging Face lists about 4.8B parameters). License: MIT."
+source_url: "https://huggingface.co/ServiceNow-AI/Apriel-5B-Instruct"
+category: "Small & On-Device Models"
+tags:
+  - "open-weights"
+  - "on-device"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: ServiceNow\n- Parameters: 4.8B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/ServiceNow-AI/Apriel-5B-Instruct>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

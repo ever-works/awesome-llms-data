@@ -1,0 +1,9 @@
+name: "DeepSeek-V2.5"
+description: "DeepSeek-V2.5 is an open-weight language model from DeepSeek, with weights published on Hugging Face (Hugging Face lists about 236B parameters). License: deepseek."
+source_url: "https://huggingface.co/deepseek-ai/DeepSeek-V2.5"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: DeepSeek\n- Parameters: 236B\n- License: deepseek\n\n## Links\n\n- Website: <https://huggingface.co/deepseek-ai/DeepSeek-V2.5>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "gemma-3-12b-it"
+description: "gemma-3-12b-it is a multimodal model from Google, with weights published on Hugging Face (Hugging Face lists about 12B parameters). License: Gemma Terms of Use."
+source_url: "https://huggingface.co/google/gemma-3-12b-it"
+category: "Multimodal Models"
+tags:
+  - "open-weights"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Google\n- Parameters: 12B\n- License: Gemma Terms of Use\n\n## Links\n\n- Website: <https://huggingface.co/google/gemma-3-12b-it>\n"
+updated_at: "2026-12-07 18:04"

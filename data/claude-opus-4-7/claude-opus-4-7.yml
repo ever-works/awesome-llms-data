@@ -1,0 +1,10 @@
+name: "Claude Opus 4.7"
+description: "Opus-tier Claude model from the 4.7 release; its tokenizer is the one Anthropic describes as the current tokenizer."
+source_url: "https://platform.claude.com/docs/en/models/opus-4-7/overview"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.claude.com.ico"
+markdown: "## Details\n\n- Provider: Anthropic\n- Context window: 1M tokens\n- Max output: 128K tokens\n\n## Links\n\n- Website: <https://platform.claude.com/docs/en/models/opus-4-7/overview>\n"
+updated_at: "2026-12-07 18:04"

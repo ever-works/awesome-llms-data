@@ -1,0 +1,11 @@
+name: "Gemini Embedding 001"
+description: "Text embedding model for semantic search, document retrieval and recommendations, with flexible output size between 128 and 3072 dimensions."
+source_url: "https://aistudio.google.com/docs/models/gemini-embedding-001"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 2,048 tokens\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-embedding-001>\n"
+updated_at: "2026-12-07 18:04"

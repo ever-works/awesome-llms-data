@@ -1,0 +1,9 @@
+name: "vicuna-13b-v1.5"
+description: "vicuna-13b-v1.5 is an open-weight language model from LMSYS, with weights published on Hugging Face. License: Llama 2 Community License."
+source_url: "https://huggingface.co/lmsys/vicuna-13b-v1.5"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: LMSYS\n- License: Llama 2 Community License\n\n## Links\n\n- Website: <https://huggingface.co/lmsys/vicuna-13b-v1.5>\n"
+updated_at: "2026-12-07 18:04"

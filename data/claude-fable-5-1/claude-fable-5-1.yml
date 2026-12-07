@@ -1,0 +1,10 @@
+name: "Claude Fable 5.1"
+description: "Earlier release in the Claude Fable line, still listed in the Anthropic models overview."
+source_url: "https://platform.claude.com/docs/en/models/fable-5-1/overview"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.claude.com.ico"
+markdown: "## Details\n\n- Provider: Anthropic\n- Context window: 1M tokens\n- Max output: 128K tokens\n\n## Links\n\n- Website: <https://platform.claude.com/docs/en/models/fable-5-1/overview>\n"
+updated_at: "2026-12-07 18:04"

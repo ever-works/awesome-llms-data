@@ -1,0 +1,10 @@
+name: "Apertus-8B-Instruct-2509"
+description: "Apertus-8B-Instruct-2509 is an open-weight language model from Swiss AI Initiative, with weights published on Hugging Face (Hugging Face lists about 8.1B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Swiss AI Initiative\n- Parameters: 8.1B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,9 @@
+name: "Kimi-K2.6"
+description: "Kimi-K2.6 is an open-weight language model from Moonshot AI, with weights published on Hugging Face (Hugging Face lists about 1T parameters). License: modified-mit."
+source_url: "https://huggingface.co/moonshotai/Kimi-K2.6"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Moonshot AI\n- Parameters: 1T\n- License: modified-mit\n\n## Links\n\n- Website: <https://huggingface.co/moonshotai/Kimi-K2.6>\n"
+updated_at: "2026-12-07 18:04"

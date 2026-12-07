@@ -1,0 +1,11 @@
+name: "Amazon Nova Multimodal Embeddings"
+description: "Embedding model that places text, documents, images, video and audio in one vector space for cross-modal search and RAG."
+source_url: "https://docs.aws.amazon.com/ai/responsible-ai/nova-multimodal-embeddings/overview.html"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "## Details\n\n- Provider: Amazon\n- Modalities: text, document, image, video, audio\n\n## Links\n\n- Website: <https://docs.aws.amazon.com/ai/responsible-ai/nova-multimodal-embeddings/overview.html>\n"
+updated_at: "2026-12-07 18:04"

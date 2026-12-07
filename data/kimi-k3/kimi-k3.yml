@@ -1,0 +1,9 @@
+name: "Kimi-K3"
+description: "Kimi-K3 is an open-weight language model from Moonshot AI, with weights published on Hugging Face (Hugging Face lists about 2.8T parameters). License: kimi-k3."
+source_url: "https://huggingface.co/moonshotai/Kimi-K3"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Moonshot AI\n- Parameters: 2.8T\n- License: kimi-k3\n\n## Links\n\n- Website: <https://huggingface.co/moonshotai/Kimi-K3>\n"
+updated_at: "2026-12-07 18:04"

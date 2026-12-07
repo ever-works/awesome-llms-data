@@ -1,0 +1,10 @@
+name: "LFM2.5-Embedding-350M"
+description: "LFM2.5-Embedding-350M is an embedding model from Liquid AI, with weights published on Hugging Face (Hugging Face lists about 354M parameters). License: lfm1.0."
+source_url: "https://huggingface.co/LiquidAI/LFM2.5-Embedding-350M"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Liquid AI\n- Parameters: 354M\n- License: lfm1.0\n\n## Links\n\n- Website: <https://huggingface.co/LiquidAI/LFM2.5-Embedding-350M>\n"
+updated_at: "2026-12-07 18:04"

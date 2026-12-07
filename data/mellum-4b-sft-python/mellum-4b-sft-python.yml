@@ -1,0 +1,11 @@
+name: "Mellum-4b-sft-python"
+description: "Mellum-4b-sft-python is a code-oriented language model from JetBrains, with weights published on Hugging Face (Hugging Face lists about 4B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/JetBrains/Mellum-4b-sft-python"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: JetBrains\n- Parameters: 4B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/JetBrains/Mellum-4b-sft-python>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

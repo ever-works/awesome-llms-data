@@ -1,0 +1,9 @@
+name: "falcon-180B-chat"
+description: "falcon-180B-chat is an open-weight language model from Technology Innovation Institute, with weights published on Hugging Face (Hugging Face lists about 180B parameters)."
+source_url: "https://huggingface.co/tiiuae/falcon-180B-chat"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Technology Innovation Institute\n- Parameters: 180B\n\n## Links\n\n- Website: <https://huggingface.co/tiiuae/falcon-180B-chat>\n"
+updated_at: "2026-12-07 18:04"

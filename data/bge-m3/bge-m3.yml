@@ -1,0 +1,11 @@
+name: "bge-m3"
+description: "bge-m3 is an embedding model from BAAI, with weights published on Hugging Face. License: MIT."
+source_url: "https://huggingface.co/BAAI/bge-m3"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: BAAI\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/BAAI/bge-m3>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

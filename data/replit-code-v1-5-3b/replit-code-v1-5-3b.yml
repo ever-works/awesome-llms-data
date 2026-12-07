@@ -1,0 +1,11 @@
+name: "replit-code-v1_5-3b"
+description: "replit-code-v1_5-3b is a code-oriented language model from Replit, with weights published on Hugging Face. License: Apache-2.0."
+source_url: "https://huggingface.co/replit/replit-code-v1_5-3b"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Replit\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/replit/replit-code-v1_5-3b>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

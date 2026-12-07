@@ -1,0 +1,10 @@
+name: "starcoder2-7b"
+description: "starcoder2-7b is a code-oriented language model from BigCode, with weights published on Hugging Face (Hugging Face lists about 7.2B parameters). License: BigCode OpenRAIL-M."
+source_url: "https://huggingface.co/bigcode/starcoder2-7b"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: BigCode\n- Parameters: 7.2B\n- License: BigCode OpenRAIL-M\n\n## Links\n\n- Website: <https://huggingface.co/bigcode/starcoder2-7b>\n"
+updated_at: "2026-12-07 18:04"

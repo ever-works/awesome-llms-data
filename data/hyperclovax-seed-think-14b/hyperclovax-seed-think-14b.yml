@@ -1,0 +1,10 @@
+name: "HyperCLOVAX-SEED-Think-14B"
+description: "HyperCLOVAX-SEED-Think-14B is a reasoning-oriented language model from NAVER, with weights published on Hugging Face (Hugging Face lists about 15B parameters). License: hyperclovax-seed."
+source_url: "https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-14B"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NAVER\n- Parameters: 15B\n- License: hyperclovax-seed\n\n## Links\n\n- Website: <https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-14B>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "Gemini 4 Live"
+description: "Gemini 4 model for live, real-time interaction over audio, video, image and text."
+source_url: "https://aistudio.google.com/docs/models/gemini-4-live"
+category: "Multimodal Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 128K tokens\n- Max output: 64K tokens\n- Modalities: audio, video, image, text\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-4-live>\n"
+updated_at: "2026-12-07 18:04"

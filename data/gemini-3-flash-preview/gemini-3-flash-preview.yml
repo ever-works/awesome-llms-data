@@ -1,0 +1,10 @@
+name: "Gemini 3 Flash Preview"
+description: "Preview Flash model that Google describes as its most capable multimodal and agentic coding model of the Flash line at that time."
+source_url: "https://aistudio.google.com/docs/models/gemini-3-flash-preview"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 1,048,576 tokens\n- Max output: 65,536 tokens\n- Modalities: text, image, video, audio, PDF in; text out\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-3-flash-preview>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Claude Mythos 5.1"
+description: "Earlier limited-availability Claude Mythos release, open only to verified organizations."
+source_url: "https://platform.claude.com/docs/en/models/mythos-5-1/overview"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/platform.claude.com.ico"
+markdown: "## Details\n\n- Provider: Anthropic\n- Context window: 1M tokens\n- Max output: 128K tokens\n\n## Links\n\n- Website: <https://platform.claude.com/docs/en/models/mythos-5-1/overview>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "Amazon Nova Lite"
+description: "Low-cost multimodal Amazon Nova model for fast image, video and text processing on Amazon Bedrock."
+source_url: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-lite.html"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.aws.amazon.com.ico"
+markdown: "## Details\n\n- Provider: Amazon\n- Context window: 300K tokens\n- Modalities: text, image, video in; text out\n\n## Links\n\n- Website: <https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-lite.html>\n"
+updated_at: "2026-12-07 18:04"

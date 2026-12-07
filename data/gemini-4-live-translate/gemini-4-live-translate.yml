@@ -1,0 +1,11 @@
+name: "Gemini 4 Live Translate"
+description: "Gemini 4 model for live speech translation that takes speech in and returns a text transcript."
+source_url: "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+category: "Multimodal Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "multimodal"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 16K tokens\n- Max output: 32K tokens\n- Modalities: audio (speech) in; text transcript out\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-4-live-translate>\n"
+updated_at: "2026-12-07 18:04"

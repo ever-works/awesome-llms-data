@@ -1,0 +1,14 @@
+- id: proprietary-models
+  name: "Proprietary Models"
+- id: open-weight-models
+  name: "Open-Weight Models"
+- id: reasoning-models
+  name: "Reasoning Models"
+- id: code-models
+  name: "Code Models"
+- id: small-and-on-device-models
+  name: "Small & On-Device Models"
+- id: multimodal-models
+  name: "Multimodal Models"
+- id: embedding-models
+  name: "Embedding Models"

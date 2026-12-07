@@ -1,0 +1,11 @@
+name: "nomic-embed-text-v2-moe"
+description: "nomic-embed-text-v2-moe is an embedding model from Nomic AI, with weights published on Hugging Face (Hugging Face lists about 475M parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Nomic AI\n- Parameters: 475M\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

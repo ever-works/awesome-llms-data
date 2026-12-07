@@ -1,0 +1,9 @@
+name: "Mistral-Large-Instruct-2411"
+description: "Mistral-Large-Instruct-2411 is an open-weight language model from Mistral AI, with weights published on Hugging Face (Hugging Face lists about 123B parameters). License: mrl."
+source_url: "https://huggingface.co/mistralai/Mistral-Large-Instruct-2411"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n- Parameters: 123B\n- License: mrl\n\n## Links\n\n- Website: <https://huggingface.co/mistralai/Mistral-Large-Instruct-2411>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "text-embedding-3-small"
+description: "Smaller, cheaper OpenAI text-embedding-3 model."
+source_url: "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/text-embedding-3-small>\n"
+updated_at: "2026-12-07 18:04"

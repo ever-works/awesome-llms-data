@@ -1,0 +1,11 @@
+name: "Voyage 4 Embeddings"
+description: "Voyage embedding family (voyage-4-large, voyage-4, voyage-4-lite, voyage-code-4) with a 32K-token context length per model."
+source_url: "https://docs.voyageai.com/docs/embeddings"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.voyageai.com.ico"
+markdown: "## Details\n\n- Provider: Voyage AI\n- Context window: 32K tokens\n\n## Links\n\n- Website: <https://docs.voyageai.com/docs/embeddings>\n"
+updated_at: "2026-12-07 18:04"

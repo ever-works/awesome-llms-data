@@ -1,0 +1,10 @@
+name: "WizardCoder-33B-V1.1"
+description: "WizardCoder-33B-V1.1 is a code-oriented language model from WizardLM Team, with weights published on Hugging Face (Hugging Face lists about 33B parameters)."
+source_url: "https://huggingface.co/WizardLMTeam/WizardCoder-33B-V1.1"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: WizardLM Team\n- Parameters: 33B\n\n## Links\n\n- Website: <https://huggingface.co/WizardLMTeam/WizardCoder-33B-V1.1>\n"
+updated_at: "2026-12-07 18:04"

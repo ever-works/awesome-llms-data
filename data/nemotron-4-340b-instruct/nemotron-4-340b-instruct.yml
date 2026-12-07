@@ -1,0 +1,9 @@
+name: "Nemotron-4-340B-Instruct"
+description: "Nemotron-4-340B-Instruct is an open-weight language model from NVIDIA, with weights published on Hugging Face. License: nvidia-open-model-license."
+source_url: "https://huggingface.co/nvidia/Nemotron-4-340B-Instruct"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: NVIDIA\n- License: nvidia-open-model-license\n\n## Links\n\n- Website: <https://huggingface.co/nvidia/Nemotron-4-340B-Instruct>\n"
+updated_at: "2026-12-07 18:04"

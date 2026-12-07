@@ -1,0 +1,9 @@
+name: "MiniMax-M2.7"
+description: "MiniMax-M2.7 is an open-weight language model from MiniMax, with weights published on Hugging Face (Hugging Face lists about 229B parameters). License: other."
+source_url: "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: MiniMax\n- Parameters: 229B\n- License: other\n\n## Links\n\n- Website: <https://huggingface.co/MiniMaxAI/MiniMax-M2.7>\n"
+updated_at: "2026-12-07 18:04"

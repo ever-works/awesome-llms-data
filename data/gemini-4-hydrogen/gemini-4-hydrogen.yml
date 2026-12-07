@@ -1,0 +1,10 @@
+name: "Gemini 4 Hydrogen"
+description: "Gemini 4 model that trades some capability for speed and efficiency in everyday coding and agentic workflows."
+source_url: "https://aistudio.google.com/docs/models/gemini-4-hydrogen"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/aistudio.google.com.ico"
+markdown: "## Details\n\n- Provider: Google\n- Context window: 1M tokens\n- Max output: 64K tokens\n- Modalities: text, image, audio, video, documents in\n\n## Links\n\n- Website: <https://aistudio.google.com/docs/models/gemini-4-hydrogen>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,10 @@
+name: "granite-4.2-30b"
+description: "granite-4.2-30b is an open-weight language model from IBM, with weights published on Hugging Face (Hugging Face lists about 29B parameters). License: Apache-2.0."
+source_url: "https://huggingface.co/ibm-granite/granite-4.2-30b"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: IBM\n- Parameters: 29B\n- License: Apache-2.0\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/ibm-granite/granite-4.2-30b>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 18:04"

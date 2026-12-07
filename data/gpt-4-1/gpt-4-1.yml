@@ -1,0 +1,10 @@
+name: "GPT-4.1"
+description: "Non-reasoning OpenAI model with strong instruction following and tool use. The docs mark it deprecated."
+source_url: "https://developers.openai.com/api/docs/models/gpt-4.1"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n- Context window: 1,047,576 tokens\n- Max output: 32,768 tokens\n- Modalities: text, image in; text out\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/gpt-4.1>\n"
+updated_at: "2026-12-07 18:04"

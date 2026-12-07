@@ -1,0 +1,11 @@
+name: "Mistral Embed"
+description: "General-purpose Mistral text embedding model for retrieval and similarity."
+source_url: "https://docs.mistral.ai/models/mistral-embed-23-12"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.mistral.ai.ico"
+markdown: "## Details\n\n- Provider: Mistral AI\n\n## Links\n\n- Website: <https://docs.mistral.ai/models/mistral-embed-23-12>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "text-embedding-3-large"
+description: "OpenAI embedding model that covers English and non-English text and is the larger of the two text-embedding-3 models."
+source_url: "https://developers.openai.com/api/docs/models/text-embedding-3-large"
+category: "Embedding Models"
+tags:
+  - "proprietary"
+  - "api"
+  - "embeddings"
+icon_url: "https://icons.duckduckgo.com/ip3/developers.openai.com.ico"
+markdown: "## Details\n\n- Provider: OpenAI\n\n## Links\n\n- Website: <https://developers.openai.com/api/docs/models/text-embedding-3-large>\n"
+updated_at: "2026-12-07 18:04"

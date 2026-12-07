@@ -1,0 +1,9 @@
+name: "Tencent-Hunyuan-Large"
+description: "Tencent-Hunyuan-Large is an open-weight language model from Tencent, with weights published on Hugging Face. License: tencent-license."
+source_url: "https://huggingface.co/tencent/Tencent-Hunyuan-Large"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Tencent\n- License: tencent-license\n\n## Links\n\n- Website: <https://huggingface.co/tencent/Tencent-Hunyuan-Large>\n"
+updated_at: "2026-12-07 18:04"

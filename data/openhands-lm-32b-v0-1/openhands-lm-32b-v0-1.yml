@@ -1,0 +1,11 @@
+name: "openhands-lm-32b-v0.1"
+description: "openhands-lm-32b-v0.1 is a code-oriented language model from All Hands AI, with weights published on Hugging Face (Hugging Face lists about 33B parameters). License: MIT."
+source_url: "https://huggingface.co/all-hands/openhands-lm-32b-v0.1"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+  - "permissive-license"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: All Hands AI\n- Parameters: 33B\n- License: MIT\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://huggingface.co/all-hands/openhands-lm-32b-v0.1>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 18:04"

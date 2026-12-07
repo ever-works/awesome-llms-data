@@ -1,0 +1,10 @@
+name: "EXAONE-Deep-32B"
+description: "EXAONE-Deep-32B is a reasoning-oriented language model from LG AI Research, with weights published on Hugging Face (Hugging Face lists about 32B parameters). License: exaone."
+source_url: "https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B"
+category: "Reasoning Models"
+tags:
+  - "open-weights"
+  - "reasoning"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: LG AI Research\n- Parameters: 32B\n- License: exaone\n\n## Links\n\n- Website: <https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B>\n"
+updated_at: "2026-12-07 18:04"

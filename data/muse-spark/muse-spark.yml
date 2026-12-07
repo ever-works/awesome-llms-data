@@ -1,0 +1,10 @@
+name: "Muse Spark"
+description: "First model of Meta Superintelligence Labs Muse series. It powers Meta AI, handles voice, text and image input and has API access only as a private preview."
+source_url: "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/"
+category: "Proprietary Models"
+tags:
+  - "proprietary"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/about.fb.com.ico"
+markdown: "## Details\n\n- Provider: Meta\n- Modalities: text, image, voice in; text out\n\n## Links\n\n- Website: <https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/>\n"
+updated_at: "2026-12-07 18:04"

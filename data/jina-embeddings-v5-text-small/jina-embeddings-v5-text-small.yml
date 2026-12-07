@@ -1,0 +1,11 @@
+name: "jina-embeddings-v5-text-small"
+description: "jina-embeddings-v5-text-small is an embedding model from Jina AI, with weights published on Hugging Face (Hugging Face lists about 596M parameters). License: CC-BY-NC-4.0."
+source_url: "https://huggingface.co/jinaai/jina-embeddings-v5-text-small"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+  - "non-commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Jina AI\n- Parameters: 596M\n- License: CC-BY-NC-4.0\n\n## Links\n\n- Website: <https://huggingface.co/jinaai/jina-embeddings-v5-text-small>\n"
+updated_at: "2026-12-07 18:04"

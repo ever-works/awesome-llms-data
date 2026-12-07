@@ -1,0 +1,10 @@
+name: "deepseek-coder-33b-instruct"
+description: "deepseek-coder-33b-instruct is a code-oriented language model from DeepSeek, with weights published on Hugging Face (Hugging Face lists about 33B parameters). License: deepseek."
+source_url: "https://huggingface.co/deepseek-ai/deepseek-coder-33b-instruct"
+category: "Code Models"
+tags:
+  - "open-weights"
+  - "coding"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: DeepSeek\n- Parameters: 33B\n- License: deepseek\n\n## Links\n\n- Website: <https://huggingface.co/deepseek-ai/deepseek-coder-33b-instruct>\n"
+updated_at: "2026-12-07 18:04"

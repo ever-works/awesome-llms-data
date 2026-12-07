@@ -1,0 +1,9 @@
+name: "Solar-Open2-250B"
+description: "Solar-Open2-250B is an open-weight language model from Upstage, with weights published on Hugging Face (Hugging Face lists about 250B parameters). License: upstage-solar-license."
+source_url: "https://huggingface.co/upstage/Solar-Open2-250B"
+category: "Open-Weight Models"
+tags:
+  - "open-weights"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Upstage\n- Parameters: 250B\n- License: upstage-solar-license\n\n## Links\n\n- Website: <https://huggingface.co/upstage/Solar-Open2-250B>\n"
+updated_at: "2026-12-07 18:04"

@@ -1,0 +1,11 @@
+name: "jina-embeddings-v5-text-nano"
+description: "jina-embeddings-v5-text-nano is an embedding model from Jina AI, with weights published on Hugging Face (Hugging Face lists about 212M parameters). License: CC-BY-NC-4.0."
+source_url: "https://huggingface.co/jinaai/jina-embeddings-v5-text-nano"
+category: "Embedding Models"
+tags:
+  - "open-weights"
+  - "embeddings"
+  - "non-commercial"
+icon_url: "https://icons.duckduckgo.com/ip3/huggingface.co.ico"
+markdown: "## Details\n\n- Provider: Jina AI\n- Parameters: 212M\n- License: CC-BY-NC-4.0\n\n## Links\n\n- Website: <https://huggingface.co/jinaai/jina-embeddings-v5-text-nano>\n"
+updated_at: "2026-12-07 18:04"
