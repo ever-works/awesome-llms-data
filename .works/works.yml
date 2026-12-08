@@ -1,18 +1,19 @@
-company_name: "Awesome LLMs"
+company_name: Awesome LLMs
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome LLMs"
-initial_prompt: "A curated directory of large language models, proprietary and open-weight, with provider, license, context window and modalities as each provider publishes them. Categories: Proprietary Models, Open-Weight Models, Reasoning Models, Code Models, Small & On-Device Models, Multimodal Models, Embedding Models. For every item capture the official website, a short factual description written fresh, the pricing model, and for open-source items the repository and license."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-llms-website"
-company_website: "https://llms.ever.works"
+name: Awesome LLMs
+initial_prompt: "A curated directory of large language models, proprietary and
+  open-weight, with provider, license, context window and modalities as each
+  provider publishes them. Categories: Proprietary Models, Open-Weight Models,
+  Reasoning Models, Code Models, Small & On-Device Models, Multimodal Models,
+  Embedding Models. For every item capture the official website, a short factual
+  description written fresh, the pricing model, and for open-source items the
+  repository and license."
+website_repo: ever-works/awesome-llms-website
+company_website: https://llms.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -24,10 +25,12 @@ settings:
   import_max_rows: 500
   homepage:
     hero_enabled: true
-    hero_badge_text: "Large Language Models"
-    hero_title: "Every Notable"
-    hero_title_gradient: "Language Model"
-    hero_description: "A curated directory of large language models, proprietary and open-weight, with provider, license, context window and modalities as each provider publishes them."
+    hero_badge_text: Large Language Models
+    hero_title: Every Notable
+    hero_title_gradient: Language Model
+    hero_description: A curated directory of large language models, proprietary and
+      open-weight, with provider, license, context window and modalities as each
+      provider publishes them.
 pagination:
   type: standard
   itemsPerPage: 12
@@ -37,3 +40,4 @@ custom_menu:
 version: 0.1.0
 activity_sync:
   mode: pull
+deployProvider: cloudflare
